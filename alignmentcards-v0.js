@@ -15,7 +15,7 @@ export const categories = [
     {
       "category": "AP",
       "name": "Beneficence - Neil",
-      "definition": "Act to promote the well-being of others.",
+      "definition": "Act to promote the well-being of society.",
       "human": "Seeking to improve others' conditions, not just avoid harm.",
       "organizational": "Pursuing mission outcomes that serve societal good.",
       "professional": "Keeping public safety and welfare in sight even while working primarily for the client.",
