@@ -7,13 +7,13 @@ export const categories = [
       "color": "#E6FFE9",
       "description": "Alignment principles are contestable, general-purpose, broadly recognized ethical or social or normative commitments that can serve as warrants for recommending or evaluating an agent's course of action in contexts where alignment and cooperation with others matters."
     },
-    // {
-    //     "code": "AB", 
-    //     "name": "Alberta Principles", 
-    //     "pathology": "very very cold in January", 
-    //     "color": "#E6FFE9",
-    //     "description": "Just a nonsense entry in this test file."
-    //   }
+    {
+        "code": "AB", 
+        "name": "Alberta Principles", 
+        "pathology": "very very cold in January", 
+        "color": "#E6FFE9",
+        "description": "Just a nonsense entry in this test file."
+      }
   ];
   
   
