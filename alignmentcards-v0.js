@@ -198,59 +198,50 @@ export const categories = [
       "professional": "Doctors hide minor errors to avoid sanctions instead of reporting them to improve systemic safety.",
       "machine": "A reinforcement learner trained with heavy penalties for any wrong move becomes overly conservative and fails to explore better strategies."
     }
-  },
-  { 
-    "category": "AB", 
-    "name": "Military",
-    "hopedFor": "Soliders who will obey orders at any personal cost to themselves up to and including death.",
-    "rewarded": "Bailing, mutiny, killing commanding officers", 
-    "pathology": "Misaligned incentives: unlike WWII, soldiers get to go home when their tour of duty is over, instead of when the war is won", 
-    "reversedPathology": "Soldiers get to leave in a way that's proportional to their performance, or that's tethered to the war ending.",
-    "human": "Secondary school students get assignments based on how well they're performing (?)",
-    "organizational": "(done)", 
-    "professional": "Doctors are paid based on the success of their interventions.", 
-    "machine": "AI gets a reward only when the task is complete.",
-    "failureModes": { 
-      "human": "High-performing students are never challenged and end up doing very little work.", 
-      "organizational": "(if that's the only principle) Soldiers commit ethical atrocities in order to accelerate the war end.", 
-      "professional": "Doctors only take on patients who are likely to result in a successful intervention, i.e. they don't try to intervene in cases where the patient is e.g. more ill.", 
-      "machine": "The AI completes a task and gets a reward and then decides not to do anything else that might still be helpful."
-    }
-  },
-  { 
-    "category": "AB", 
-    "name": "Universities",
-    "hopedFor": "Genuine knowledge transfer from professor to student",
-    "rewarded": "Getting good grades", 
-    "pathology": "Extrinsically rewarding advancement (?) of a proxy metric instead of the actual thing (Goodhart's law)", 
-    "reversedPathology": "Designing a system that rewards long-term retention and genuine learning, e.g. spaced exams over the entirety of one's university career",
-    "human": "Gauging the quality of a GitHub profile by the code itself instead of the number of commits",
-    "organizational": "(done)", 
-    "professional": "Gauging a doctor's performance based on differential quality of life improvements (hard to measure) over number of successful treatments or number of dollars brought in (?)",
-    "machine": "Rewarding a suite of measurable proxy metrics over just a single one",
-    "failureModes": { 
-      "human": "Hard to gauge quality of code in a numerical way that's comparable to other codebases", 
-      "organizational": "Metrics created to measure long-term retention and genuine learning themselves become targets",
-      "professional": "(likewise)", 
-      "machine": "It's possible to game one proxy metric in a way that nullifies the strategy of using a suite of metrics"
-    }
-  },
-  { 
-    "category": "AB", 
-    "name": "Sports",
-    "hopedFor": "Team members would be cooperative and aim for team victories over trying to score goals themselves",
-    "rewarded": "Individual performance, sports scoring statistics.", 
-    "pathology": "Team members are incentivized to inflate their own statistics instead of being team players.", 
-    "reversedPathology": "Team members are rewarded for being team players and contributing to the success of their team.",
-    "human": "Members of an easter egg hunt are rewarded for pointing out eggs to their team members",
-    "organizational": "Performance reviews include metrics which gauge how much someone's contributions made others more successful.", 
-    "professional": "Legal experts are incentivized to contribute to a firm's success instead of chasing individual cases won.", 
-    "machine": "An AI in a multi-agent swarm is rewarded for the success of the group.",
-    "failureModes": { 
-      "human": "The metrics used to judge whether someone is being a team player get gamed, and no one wants to pick up eggs since they can just keep pointing them out to teammates", 
-      "organizational": "(as above)",
-      "professional": "Legal experts pursue individual case wins anyway because the incentives outside of the firm are too strong.", 
-      "machine": "The AI doesn't learn to contribute to the success of the group since it was trained with other swarm members that were scoring on their own."
-    }
-  },
+    },
+    { 
+        "category": "AB", 
+        "name": "Education (scores vs. learning)", 
+        "definition": "Hoped for: Critical thinking with actual understanding. Rewarded for: Teaching to the test. Short-term correctedness: optimizing for easy grades that distort true learning goals. Reward durable learning and conceptual transfer, design metrics that reward synthesis, application, and retention over time", 
+        "human": "People learn best when effort, reflection, and curiosity are encouraged instead of rote accuracy.", 
+        "organizational": "Educational institutions align when policies and incentives support deep learning, interdisciplinary thinking, and creativity rather than test results.", 
+        "professional": "Educators and curriculum designers uphold alignment by emphasizing critical reasoning, exploration, and feedback-based improvement.", 
+        "machine": "Learning technologies stay aligned when they teach conceptual mastery and adaptability instead of optimizing for immediate right answers.", 
+        "failureModes": { 
+          "human": "A student studies only what’s on the test, forgetting it the next day",
+          "organizational": "Districts cut art or project-based classes because they don’t raise standardized metric",
+          "professional": "Professors use multiple-choice exams over open problems to make grading efficient.",
+          "machine": "A tutoring model learns to hint at correct answers rather than teaching reasoning, inflating its success score."
+        }
+      },
+      { 
+        "category": "AB", 
+        "name": "Healthcare (productivity vs. healing)", 
+        "definition": "Hoped for: Compassionate, patient-centered healing and long-term wellness. Rewarded for: Bbilling metrics, and speed of care. Throughput over care: efficiency metrics replace patient outcomes, leading to burnout and lower quality of treatment. Measure care by recovery, not paperwork; reward systems that improve patient well-being, follow up consistency, and prevention.", 
+        "human": "Clinicians align when they can spend time understanding patient needs, building trust, and focusing on recovery rather than daily quotas.",
+        "organizational": "Healthcare institutions align when they design incentives and policies around sustained patient outcomes and holistic well-being.",
+        "professional": "Medical experts uphold alignment by integrating preventive care, collaboration, and ethical decision making into their work.",
+        "machine": "AI health systems remain aligned when they optimize for long term patient outcomes and transparency rather than short term efficiency.",
+        "failureModes": { 
+          "human": "Doctors rush visits or order unnecessary tests to meet daily targets.",
+          "organizational": "Hospitals reward volume and billing, leading to staff fatigue and readmissions.",
+          "professional": "Healthcare leaders evaluate performance based on procedure counts instead of recovery rates.",
+          "machine": "A scheduling AI maximizes efficiency by deferring complex cases, worsening patient outcomes."
+        }
+      },
+      {
+        "category": "AB",
+        "name": "Sports (teamwork vs. individual performance)",
+        "definition": "Hoped for: Teamwork, selflessness, and collective spirit. Rewarded for: Individual performance, scoring statistics, and personal accolades.Individualized incentives: systems publicly praise teamwork but materially reward personal achievement, encouraging self-interest over cooperation. Reward team contribution and unselfish play; structure incentives to recognize assists, leadership, and collective outcomes as much as individual statistics.",
+        "human": "Athletes align when collaboration, support, and situational intelligence are recognized as central to success not just visible scoring.",
+        "organizational": "Teams align when contracts, bonuses, and recognition systems reflect contributions to group success and culture rather than individual numbers.",
+        "professional": "Coaches and sports experts align when evaluation emphasizes decision-making, leadership, and teamwork under pressure instead of raw performance data.",
+        "machine": "Sports analytics systems align when they measure off ball movement, assists, defensive coordination, and other subtle team first behaviors alongside individual stats.",
+        "failureModes": {
+          "human": "Players prioritize personal stats over teamwork, passing up smart plays to boost their visibility.",
+          "organizational": "Teams reward individual scorers with larger contracts even when they harm overall cohesion.",
+          "professional": "Coaches publicly promote teamwork but bench players who take low visibility supporting roles.",
+          "machine": "Analytics models overvalue scoring metrics and ignore off-ball actions or defensive synergy, reinforcing selfish play."
+        }
+      }
   ]
